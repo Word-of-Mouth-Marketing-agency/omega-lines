@@ -54,18 +54,12 @@ async function seedGlobals(payload: Awaited<ReturnType<typeof getPayloadClient>>
     slug: "contact-information",
     data: {
       address: "16 Rabaa Investment Buildings, Nozha St., Nasr City, Cairo \u2013 Egypt",
-      telephoneNumbers: [
-        { number: "+202 2 418 61 56" },
-        { number: "+202 2 690 74 98" },
-      ],
-      faxNumbers: [
-        { number: "+202 2 690 01 94" },
-      ],
+      telephoneNumbers: [],
+      faxNumbers: [],
       cellNumbers: [
-        { number: "+2 011 1 550 85 45" },
-        { number: "+2 014 0 209 555" },
-        { number: "+2 012 2 399 49 09" },
-        { number: "+2 011 1 093 20 01" },
+        { number: "+20 111 550 8545" },
+        { number: "+20 122 399 4909" },
+        { number: "+20 114 020 9555" },
       ],
       emailAddresses: [
         { email: "info@omegalineegypt.com" },

@@ -184,7 +184,7 @@ export function ContactForm({ locale, preselectedProduct, products = [] }: Conta
 
       <div className="mt-5 grid gap-5 sm:grid-cols-2">
         <Field name="phone" label="Phone" error={fieldErrors.phone} required>
-          <input id="phone" value={form.phone} onChange={(e) => updateField("phone", e.target.value)} type="tel" className={inputClass} placeholder="+20 2 418 61 56" aria-describedby={fieldErrors.phone ? "phone-error" : undefined} aria-invalid={fieldErrors.phone ? "true" : undefined} />
+          <input id="phone" value={form.phone} onChange={(e) => updateField("phone", e.target.value)} type="tel" className={inputClass} placeholder="+20 2 0000 0000" aria-describedby={fieldErrors.phone ? "phone-error" : undefined} aria-invalid={fieldErrors.phone ? "true" : undefined} />
         </Field>
         <Field name="cellPhone" label="Cell Phone" error={fieldErrors.cellPhone} required>
           <input id="cellPhone" value={form.cellPhone} onChange={(e) => updateField("cellPhone", e.target.value)} type="tel" className={inputClass} placeholder="+20 100 000 0000" aria-describedby={fieldErrors.cellPhone ? "cellPhone-error" : undefined} aria-invalid={fieldErrors.cellPhone ? "true" : undefined} />

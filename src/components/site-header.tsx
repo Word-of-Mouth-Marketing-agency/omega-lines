@@ -13,6 +13,7 @@ type HeaderGlobal = {
 
 type ContactGlobal = {
   telephoneNumbers?: Array<{ number?: string | null }> | null;
+  cellNumbers?: Array<{ number?: string | null }> | null;
   emailAddresses?: Array<{ email?: string | null }> | null;
   address?: string | null;
 };
@@ -62,7 +63,7 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
       productsByCategory={productsByCategory}
       contact={{
         email: contact?.emailAddresses?.[0]?.email ?? "info@omegalineegypt.com",
-        phone: contact?.telephoneNumbers?.[0]?.number ?? "+2 011 1 550 85 45",
+        phone: contact?.telephoneNumbers?.[0]?.number ?? contact?.cellNumbers?.[0]?.number ?? "+20 111 550 8545",
         location: contact?.address ?? "16 Rabaa Investment Buildings, Nozha St., Nasr City, Cairo – Egypt",
       }}
       socialLinks={socialLinks}
